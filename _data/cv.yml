@@ -51,7 +51,7 @@ cv:
           - Wireless Sensor Networks.
           - Web Development.
 
-      - institution: Nagpur Universty
+      - institution: Nagpur University
         location: India
         url: https://nagpuruniversity.ac.in/
         area: Electrical Engineering
@@ -61,7 +61,7 @@ cv:
         score: ""
         highlights:
           - C Programming.
-          - Micro-Controllers.
+          - Microcontrollers.
 
     Experience:
       - company: Comcast
@@ -81,7 +81,7 @@ cv:
         location: Victoria, Australia
         start_date: 2018
         end_date: 2022
-        summary: While in this role, I learnt the intricacies and nuances of qualitative HCI research. Also, taught a course on web programming to graduate and post-graduate students.
+        summary: While in this role, I learnt the intricacies and nuances of qualitative HCI research. Also taught a course on web programming to graduate and post-graduate students.
         highlights:
           - Semi-Structured Interviews.
           - Teaching Web programming.
@@ -91,7 +91,7 @@ cv:
         location: Mt. Laurel, NJ, USA
         start_date: 2016
         end_date: 2018
-        summary: One of the major highlights of my time in this role was creation of a tool (dashboard) consisting of charts and graphs to allow network engineers to monitor network traffic to discover and report anomalies.
+        summary: One of the major highlights of my time in this role was the creation of a tool (dashboard) consisting of charts and graphs to allow network engineers to monitor network traffic to discover and report anomalies.
         highlights:
           - Voice over IP.
           - Elasticsearch, Logstash, Kibana and JavaScript.
@@ -101,17 +101,17 @@ cv:
         location: Omaha, NE, USA
         start_date: 2014
         end_date: 2016
-        summary: In this role, I implemented front-end and back-end code changes to improve user experience of the Gallup homepage.
+        summary: In this role, I implemented front-end and back-end code changes to improve the user experience of the Gallup homepage.
         highlights:
           - C#.
           - SharePoint.
 
-      - company: Comviva
+      - Company: Comviva
         position: Software Engineer
         location: Bangalore, India
         start_date: 2011
         end_date: 2012
-        summary: In this role, I contributed to the development of several tools, and automated several manual processes to enhance the QA team's efficiency.
+        summary: In this role, I contributed to developing several tools and automating manual processes to enhance the QA team's efficiency.
         highlights:
           - C.
           - Selenium.
@@ -121,21 +121,21 @@ cv:
         location: Bangalore, India
         start_date: 2010
         end_date: 2011
-        summary: My first job, where I developed hands on coding experience, and contributed to the development of software for scanning tissue sample.
+        summary: My first job, where I developed hands-on coding experience and contributed to the development of software for scanning tissue samples.
         highlights:
           - C#.
           - C.
 
     Volunteer: []
       # - company: People's Climate March
-      #   position: Lead Organizer
+      #   position: Lead Organiser
       #   location: Zurich, Switzerland
       #   start_date: 2014-04-01
       #   end_date: 2015-07-01
-      #   summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      #   summary: Lead organiser for the New York City branch of the People's Climate March, the largest climate march in history.
       #   highlights:
-      #     - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-      #     - "Men of the year 2014 by Time magazine"
+      # - "Awarded the 'Climate Hero' award by Greenpeace for my efforts organising the march."
+      #     - "Men of the Year 2014 by Time magazine"
 
     Awards:
       - title: NSF Student Grant 2014
@@ -143,13 +143,13 @@ cv:
         authors: ""
         awarder: U.S. National Science Foundation
         url: https://www.nsf.gov/
-        summary: The student travel grant is a funding support program sponsored by the US National Science Foundation (NSF) to help students cover costs associated with attending academic conferences and related research events.
+        summary: The student travel grant is a funding program sponsored by the US National Science Foundation (NSF) to help students cover the costs of attending academic conferences and related research events.
 
       - title: Client Appreciation Award
         date: 2018
         authors: ""
         awarder: Infosys Ltd.
-        summary: The Infosys Client Appreciation Award recognizes employees for their exceptional collaboration, innovation, and contributions to successful project outcomes when working for an external client's project.
+        summary: The Infosys Client Appreciation Award recognises employees for their exceptional collaboration, innovation, and contributions to successful project outcomes when working for an external client's project.
 
     Publications:
       - title: Older adults and their acquisition of digital skills- A review of current research evidence
@@ -161,7 +161,7 @@ cv:
         releaseDate: 2021-02-15
         url: https://dl.acm.org/doi/10.1145/3441000.3441053
         summary: Conducted a systematic literature review of 22 articles examining challenges older adults face when learning digital skills. Identified five primary barrier categories- age-related factors, technology design issues, low self-efficacy, negative societal attitudes, and inadequate training materials. Found that learning challenges often trigger anxiety and fear, undermining confidence in technology use. Proposed recommendations for improving digital skills training to better support older adult learners.
-
+      
       - title: VCare- A Personal Emergency Response System to Promote Safe and Independent Living Among Elders Staying by Themselves in Community or Residential Settings
         authors:
           - Priyankar Bhattacharjee
@@ -169,15 +169,15 @@ cv:
         releaseDate: 2015-05-01
         url: https://digitalcommons.unl.edu/ceendiss/32/
         summary: This thesis proposes an information and communication technology (ICT) solution for remote monitoring of older individuals. The work presents a robust, cost-effective, and secure system design that enables caregivers to monitor functional status and receive alerts during emergencies, while mitigating data security risks and service costs. The research contributes to the field of technology-assisted independent living by offering solutions that reduce caregiver burden and support ageing in place.
-
+        
       - title: Workplace monitoring of employee health using the workstation PC as a platform
         authors:
           - Priyankar Bhattacharjee
         publisher: IEEE
         releaseDate: 2015-02-12
         url: https://ieeexplore.ieee.org/document/7038923
-        summary: This work proposed a novel approach to healthcare monitoring that utilizes office workstation PCs to track employee health, reducing reliance on wearable devices and traditional telehealth systems. Demonstrated how this technology can minimize doctor visits during work hours, decrease dependency on institutional healthcare settings for routine check-ups, and enable early detection of health deterioration. The research shows potential for reducing sick leave, improving employee productivity, and lowering healthcare expenditures by facilitating timely interventions for chronic illness management in the workplace.
-
+        summary: This work proposed a novel approach to healthcare monitoring that utilises office workstation PCs to track employee health, reducing reliance on wearable devices and traditional telehealth systems. Demonstrated how this technology can minimize doctor visits during work hours, decrease dependency on institutional healthcare settings for routine check-ups, and enable early detection of health deterioration. The research shows potential for reducing sick leave, improving employee productivity, and lowering healthcare expenditures by facilitating timely interventions for chronic illness management in the workplace.
+        
     Skills:
       - name: Data Analysis and Visualisation
         level: Advanced
@@ -187,17 +187,17 @@ cv:
       - name: Qualitative Methods
         level: Advanced
         icon: fa-solid fa-hashtag
-        keywords: "Survey-Design, Semi-Structured Interviews, Literature Review, Participant Recruitment, Ethics Application, Transcribing"
+        keywords: "Survey Design, Semi-Structured Interviews, Literature Review, Participant Recruitment, Ethics Application, Transcribing"
 
       - name: Software Engineering
         level: Advanced
         icon: fa-solid fa-terminal
-        keywords: "Web-Development, Software Testing, Requirements Gathering, Software Automation, NodeJs, HTML5, CSS"
+        keywords: "Web Development, Software Testing, Requirements Gathering, Software Automation, Node.js, HTML5, CSS"
 
       - name: UX Research
         level: Advanced
         icon: fa-solid fa-users
-        keywords: "Digital Accessibility, WCAG, Inclusive Design, Empathy Maps, Persona, User-Journeys"
+        keywords: "Digital Accessibility, WCAG, Inclusive Design, Empathy Maps, Persona, User Journeys"
 
     Languages:
       - name: Bengali
@@ -224,7 +224,7 @@ cv:
         keywords: "Ageing, Digital Divide, HCI, Gerontechnology, Digital Skills, Learning, Human Behaviour"
 
     Certificates:
-      - name: How to Design For An Aging Population
+      - name: How to Design For An Ageing Population
         date: 2025-01-01
         issuer: IxDF
         icon: fa-solid fa-universal-access
