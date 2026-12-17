@@ -178,14 +178,6 @@ cv:
         url: https://ieeexplore.ieee.org/document/7038923
         summary: This work proposed a novel approach to healthcare monitoring that utilizes office workstation PCs to track employee health, reducing reliance on wearable devices and traditional telehealth systems. Demonstrated how this technology can minimize doctor visits during work hours, decrease dependency on institutional healthcare settings for routine check-ups, and enable early detection of health deterioration. The research shows potential for reducing sick leave, improving employee productivity, and lowering healthcare expenditures by facilitating timely interventions for chronic illness management in the workplace.
 
-      - title: The Computer Mouse as health monitoring tool aimed to alleviate the negative impact of missed appointments.
-        authors:
-          - Priyankar Bhattacharjee
-        publisher: IEEE
-        releaseDate: 2015-02-12
-        url: https://www.researchgate.net/publication/265905991_The_Computer_Mouse_as_health_monitoring_tool_aimed_to_alleviate_the_negative_impact_of_missed_appointments#fullTextFileContent
-        summary: Proposed a novel remote health monitoring approach that provides healthcare providers with real-time access to patient health status, thereby reducing the need for routine clinical visits. The research offers an alternative to existing reminder systems and predictive algorithms by enabling continuous patient monitoring that minimizes appointment-based care dependencies and associated no-show rates.
-
     Skills:
       - name: Data Analysis and Visualisation
         level: Advanced
